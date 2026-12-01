@@ -1,0 +1,35 @@
+{
+  "new_media_sha256": "483b86544eb0cc5791ff51e01b790c3283b7851f3d2c8c40150d8a466bbab15c",
+  "supplied_media_sha256": "e6fe0339206b772a6e5286281c6cc2e8c2d176ba2d34cc0308d3b79066e38b98",
+  "new_data_differ_from_supplied": true,
+  "observations": 6240,
+  "series": 30,
+  "missing_values": 0,
+  "duplicate_series_days": 0,
+  "nonpositive_spend": 0,
+  "split_date_ranges": {
+    "calibration": {
+      "min": "2026-01-01",
+      "max": "2026-01-28"
+    },
+    "test": {
+      "min": "2026-06-18",
+      "max": "2026-07-27"
+    },
+    "train": {
+      "min": "2026-01-29",
+      "max": "2026-06-17"
+    }
+  },
+  "checks_passed": [
+    "panel_completeness",
+    "split_boundaries",
+    "positive_spend",
+    "no_truth_in_media",
+    "balanced_event_directions",
+    "reproducible_csv_bytes",
+    "truth_independent_of_noise",
+    "noiseless_step_onset_and_persistence",
+    "spike_audit_reconstruction"
+  ]
+}

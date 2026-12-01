@@ -1,0 +1,36 @@
+{
+  "model_families": [
+    "normal",
+    "student"
+  ],
+  "student_degrees_of_freedom": 4,
+  "training_days": 140,
+  "future_days": 40,
+  "calibration_days": 28,
+  "change_prior_support": "all internal training boundaries, days 1 through 139",
+  "minimum_days_either_side_for_alert": 28,
+  "material_ratio_lower": 0.8,
+  "material_ratio_upper": 1.2,
+  "directional_alert_probability": 0.95,
+  "chains": 4,
+  "warmup_per_chain": 2000,
+  "draws_per_chain": {
+    "normal": 8000,
+    "student": 4000,
+    "normal_wide": 8000,
+    "student_wide": 4000
+  },
+  "target_accept": 0.95,
+  "max_treedepth": 12,
+  "seeds": {
+    "normal": 73931,
+    "student": 73932,
+    "normal_wide": 73933,
+    "student_wide": 73934
+  },
+  "baseline": "scan 28-day medians either side of each eligible boundary; select the largest absolute log ratio and apply the same 0.8/1.2 material thresholds",
+  "evaluation_target": "fixed-origin marginal daily predictive densities in the 40-day continuation block; no updating with test outcomes",
+  "notes": "Design, likelihoods, thresholds and primary comparison fixed before evaluation. Computational settings may be increased solely to resolve diagnostic failures.",
+  "computational_revision": "Initial 1500+1500 fits needed longer sampling; 4000+2000 and low-rank mass adaptation still had weakly mixed edge-change intercept tails. Final fits use an exact final-level parameterization with the same proper priors, verified by direct state-specific joint-density tests. Both Gaussian fits were extended from 4000 to 8000 retained draws per chain because a rare null-state probability had low bulk ESS (355 main, 280 wide) and affected future-density integration; wider-prior derived Rhat was 1.01116 at the shorter length.",
+  "parameterization": "final regime level L=alpha+z*delta, with exact state-specific prior correction; original statistical model unchanged"
+}

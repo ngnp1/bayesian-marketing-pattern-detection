@@ -1,0 +1,13 @@
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+matplotlib==3.10.3
+pymc==5.25.1
+pytensor==2.31.7
+arviz==0.22.0
+nutpie==0.15.2
+numba==0.61.2
+h5netcdf==1.8.3
+h5py==3.16.0
+xarray==2026.9.0
+pytest==9.2.0

@@ -1,0 +1,36 @@
+{
+  "seed": 20261128,
+  "generator": "src/simulate.py; independent spend-only simulation",
+  "simmmulator_executed": false,
+  "row_counts": {
+    "media.csv": 6240,
+    "truth.csv": 30,
+    "injected_spikes.csv": 124
+  },
+  "split_counts": {
+    "calibration": 840,
+    "test": 1200,
+    "train": 4200
+  },
+  "group_counts": {
+    "large": 6,
+    "moderate": 6,
+    "null": 12,
+    "small": 6
+  },
+  "date_min": "2026-01-01",
+  "date_max": "2026-07-27",
+  "sha256": {
+    "media.csv": "483b86544eb0cc5791ff51e01b790c3283b7851f3d2c8c40150d8a466bbab15c",
+    "truth.csv": "82781c279b1c7c7b3edb8205c2d0a2bea9ab295c0fdba98fba71012bb16c35a6",
+    "injected_spikes.csv": "11d1e73b6e2096e62a7f4a49652c35c07f6c4ba76c40fa60de893953603b9ccb"
+  },
+  "config_sha256": "b3ea8195859c6abff018bce51cef1b29acc9f3cbc6c8d56f4c57e27f8f877753",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "spikes_by_split": {
+    "calibration": 20,
+    "test": 20,
+    "train": 84
+  }
+}

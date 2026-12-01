@@ -1,0 +1,31 @@
+series,market,channel,has_change,tau,ratio,group
+AT_TV,AT,TV,False,,1,null
+AT_Radio,AT,Radio,True,48,1.35,moderate
+AT_Google_Discovery,AT,Google Discovery,True,102,0.740740740741,moderate
+AT_Facebook,AT,Facebook,True,59,1.35,moderate
+AT_Instagram,AT,Instagram,False,,1,null
+AT_Google_Search,AT,Google Search,True,69,1.1,small
+CH_TV,CH,TV,False,,1,null
+CH_Radio,CH,Radio,True,101,0.909090909091,small
+CH_Google_Discovery,CH,Google Discovery,True,63,0.555555555556,large
+CH_Facebook,CH,Facebook,True,53,1.1,small
+CH_Instagram,CH,Instagram,True,59,0.909090909091,small
+CH_Google_Search,CH,Google Search,True,58,1.8,large
+DE_TV,DE,TV,False,,1,null
+DE_Radio,DE,Radio,True,58,1.1,small
+DE_Google_Discovery,DE,Google Discovery,True,97,0.555555555556,large
+DE_Facebook,DE,Facebook,True,103,0.909090909091,small
+DE_Instagram,DE,Instagram,False,,1,null
+DE_Google_Search,DE,Google Search,True,48,0.740740740741,moderate
+FI_TV,FI,TV,True,72,0.555555555556,large
+FI_Radio,FI,Radio,False,,1,null
+FI_Google_Discovery,FI,Google Discovery,True,80,1.8,large
+FI_Facebook,FI,Facebook,False,,1,null
+FI_Instagram,FI,Instagram,False,,1,null
+FI_Google_Search,FI,Google Search,False,,1,null
+US_TV,US,TV,True,39,0.740740740741,moderate
+US_Radio,US,Radio,False,,1,null
+US_Google_Discovery,US,Google Discovery,False,,1,null
+US_Facebook,US,Facebook,False,,1,null
+US_Instagram,US,Instagram,True,87,1.35,moderate
+US_Google_Search,US,Google Search,True,41,1.8,large

@@ -1,0 +1,39 @@
+{
+  "seed": 20261128,
+  "analysis_start_date": "2026-01-29",
+  "calibration_days": 28,
+  "analysis_days": 180,
+  "training_days": 140,
+  "daily_total_reference_spend": 18500.0,
+  "markets": {
+    "AT": 0.25,
+    "CH": 0.30,
+    "DE": 1.00,
+    "FI": 0.20,
+    "US": 1.30
+  },
+  "channels": [
+    {"name": "TV", "share": 0.40, "log_sigma": 0.10, "weekly_sin": 0.05, "weekly_cos": 0.03},
+    {"name": "Radio", "share": 0.10, "log_sigma": 0.15, "weekly_sin": 0.08, "weekly_cos": -0.04},
+    {"name": "Google Discovery", "share": 0.07, "log_sigma": 0.18, "weekly_sin": -0.06, "weekly_cos": 0.05},
+    {"name": "Facebook", "share": 0.13, "log_sigma": 0.17, "weekly_sin": 0.10, "weekly_cos": 0.02},
+    {"name": "Instagram", "share": 0.07, "log_sigma": 0.22, "weekly_sin": 0.07, "weekly_cos": -0.06},
+    {"name": "Google Search", "share": 0.23, "log_sigma": 0.14, "weekly_sin": -0.05, "weekly_cos": 0.07}
+  ],
+  "linear_trend_log_change": 0.12,
+  "steps": {
+    "onset_min_day": 35,
+    "onset_max_day": 104,
+    "groups": [
+      {"name": "null", "count": 12, "upward_ratio": 1.0},
+      {"name": "small", "count": 6, "upward_ratio": 1.1},
+      {"name": "moderate", "count": 6, "upward_ratio": 1.35},
+      {"name": "large", "count": 6, "upward_ratio": 1.8}
+    ]
+  },
+  "spikes": {
+    "probability": 0.02,
+    "log_scale": 0.8
+  },
+  "description": "Fresh spend-only benchmark. Numerical budget scales are inspired by the supplied configuration; all observations are newly generated, with no execution of siMMMulator or generation of sales."
+}
